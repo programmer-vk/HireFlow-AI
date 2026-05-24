@@ -1,0 +1,15 @@
+streamlit
+pinecone
+sentence-transformers
+scikit-learn
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-huggingface
+openai
+numpy
+pydantic
+python-dotenv
+PyYAML
+pypdf
